@@ -1,0 +1,105 @@
+{
+  "_notice": "PROVISIONAL MAPPING. Derived from the user's supplied chart plus proposed Roman conventions. Confirm ambiguous values before production use.",
+  "consonants": {
+    "kh": "ခ",
+    "gh": "ဃ",
+    "ng": "င",
+    "ch": "စ",
+    "jh": "ဈ",
+    "ny": "ည",
+    "ṭh": "ဌ",
+    "ṭ": "ဋ",
+    "ḍh": "ဎ",
+    "ḍ": "ဍ",
+    "ṇ": "ဏ",
+    "th": "ထ",
+    "dh": "ဓ",
+    "ph": "ဖ",
+    "bh": "ဘ",
+    "k": "က",
+    "g": "ဂ",
+    "j": "ဇ",
+    "t": "တ",
+    "d": "ဒ",
+    "n": "န",
+    "p": "ပ",
+    "b": "ဗ",
+    "m": "မ",
+    "y": "ယ",
+    "r": "ရ",
+    "l": "လ",
+    "w": "ဝ",
+    "s": "သ",
+    "h": "ဟ",
+    "ḷ": "ဠ",
+    "chh": "ဆ"
+  },
+  "independent_vowels": {
+    "ā": "အာ",
+    "i": "ဣ",
+    "ī": "ဤ",
+    "u": "ဥ",
+    "ū": "ဦ",
+    "e": "ဧ",
+    "ae": "အဲ",
+    "o": "ဩ",
+    "ō": "ဪ",
+    "a": "အ"
+  },
+  "vowel_signs": {
+    "ā": "ာ",
+    "i": "ိ",
+    "ī": "ီ",
+    "u": "ု",
+    "ū": "ူ",
+    "e": "ေ",
+    "ae": "ဲ",
+    "o": "ော",
+    "ō": "ို",
+    "a": ""
+  },
+  "medials": {
+    "y": "ျ",
+    "r": "ြ",
+    "w": "ွ",
+    "h": "ှ"
+  },
+  "special_signs": {
+    "asat": "်",
+    "creaky": "့",
+    "high": "း",
+    "anusvara": "ံ"
+  },
+  "special_input_pending_confirmation": {
+    "asat_suffix": "",
+    "creaky_tone_suffix": "",
+    "high_tone_suffix": "",
+    "anusvara_suffix": ""
+  },
+  "stacked_consonants": {
+    "kk": "က္က",
+    "ngg": "င်္ဂ",
+    "cc": "စ္စ",
+    "nd": "န္ဒ",
+    "mbh": "မ္ဘ",
+    "ddh": "ဒ္ဓ"
+  },
+  "ambiguities": [
+    "The user confirmed ch=စ, chh=ဆ; c is not assigned as an alternative.",
+    "The user confirmed o=ော and ō=ို for dependent vowel signs.",
+    "The user confirmed ny=ည.",
+    "Special shortcuts are provisional keyboard conventions: ;=်, ^=့, :=း, ~=ံ. They can be changed if the user prefers different keys."
+  ],
+  "special_input": {
+    ";": "်",
+    "^": "့",
+    ":": "း",
+    "~": "ံ"
+  },
+  "special_input_explanation": {
+    ";": "Asat (်)",
+    "^": "Creaky tone mark (့)",
+    ":": "High tone mark (း)",
+    "~": "Anusvara (ံ)"
+  }
+}
